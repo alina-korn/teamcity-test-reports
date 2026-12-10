@@ -1,0 +1,1 @@
+{"uuid": "aa2d5dba-1aab-4b92-8412-facb72e4d47d", "start": 1796920231704, "stop": 1796920231752, "befores": [{"status": "passed", "start": 1796920231704, "stop": 1796920231704, "name": "create_user_request"}], "afters": [{"start": 1796920231752, "name": "create_user_request::<lambda>"}]}
