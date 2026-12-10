@@ -1,0 +1,1 @@
+{"uuid": "620d7670-e506-4084-80c2-05f7593d0f9e", "start": 1796904672702, "stop": 1796904682694, "befores": [{"status": "passed", "start": 1796904672702, "stop": 1796904672702, "name": "confirmation_password"}], "afters": [{"start": 1796904682694, "name": "confirmation_password:[redacted]"}]}
