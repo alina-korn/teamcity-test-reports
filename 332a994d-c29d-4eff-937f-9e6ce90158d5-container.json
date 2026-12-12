@@ -1,0 +1,1 @@
+{"uuid": "6049f342-e870-4cf4-8d4f-b2cb25c933c6", "children": ["dc34828a-6efd-4b45-8eb6-0e6e8797d207"], "start": 1797048824499, "stop": 1797048830428, "befores": [{"status": "passed", "start": 1797048824499, "stop": 1797048824500, "name": "Track created objects"}], "afters": [{"status": "passed", "start": 1797048830427, "stop": 1797048830427, "name": "Clean up created objects"}]}
