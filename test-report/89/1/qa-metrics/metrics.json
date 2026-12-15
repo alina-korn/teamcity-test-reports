@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "report_number": 89,
+  "attempt": 1,
+  "profile": "api",
+  "suites": [
+    {
+      "name": "api",
+      "status": "complete",
+      "source_attempt": 1
+    }
+  ],
+  "metrics": [
+    {
+      "key": "result_completeness",
+      "title": "Result completeness",
+      "value": "1 / 1",
+      "description": "Expected test sets with complete results."
+    }
+  ],
+  "swagger_coverage": null,
+  "swagger_coverage_history": []
+}
