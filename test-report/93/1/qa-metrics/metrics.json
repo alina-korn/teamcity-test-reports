@@ -1,0 +1,239 @@
+{
+  "schema_version": 2,
+  "report_number": 93,
+  "attempt": 1,
+  "branch": null,
+  "profile": "api-ui",
+  "suites": [
+    {
+      "name": "api",
+      "status": "complete",
+      "source_attempt": 1
+    },
+    {
+      "name": "ui-chromium",
+      "status": "complete",
+      "source_attempt": 1
+    },
+    {
+      "name": "ui-firefox",
+      "status": "complete",
+      "source_attempt": 1
+    },
+    {
+      "name": "ui-webkit",
+      "status": "complete",
+      "source_attempt": 1
+    }
+  ],
+  "result_completeness": {
+    "complete": 4,
+    "expected": 4,
+    "status": "Complete"
+  },
+  "has_coverage": true,
+  "warnings": [],
+  "sections": {
+    "functional": null,
+    "stability": {
+      "title": "Test Stability",
+      "cards": [
+        {
+          "key": "pass_rate",
+          "title": "Overall Pass Rate",
+          "value": 98.78,
+          "unit": "%",
+          "description": "81 passed / 82 executed"
+        },
+        {
+          "key": "failed",
+          "title": "Failed Tests",
+          "value": 1,
+          "unit": "",
+          "description": "0 broken · 6 skipped"
+        },
+        {
+          "key": "test_seconds",
+          "title": "Total Test Time",
+          "value": 304.634,
+          "unit": "s",
+          "description": "Sum of final executed test durations"
+        },
+        {
+          "key": "flaky_rate",
+          "title": "Flaky Test Rate",
+          "value": null,
+          "unit": "%",
+          "description": "No comparable retries after failure"
+        }
+      ],
+      "charts": [
+        {
+          "key": "regression",
+          "title": "Regression Trend",
+          "type": "line",
+          "unit": "%",
+          "description": "Pass rate across complete reports with known outcomes.",
+          "labels": [
+            26,
+            28,
+            29,
+            30,
+            31,
+            46,
+            47,
+            48,
+            49,
+            50,
+            86,
+            93
+          ],
+          "series": [
+            {
+              "key": "pass_rate",
+              "label": "Pass rate",
+              "values": [
+                100.0,
+                100.0,
+                100.0,
+                100.0,
+                100.0,
+                95.12,
+                97.56,
+                93.9,
+                100.0,
+                96.34,
+                100.0,
+                98.78
+              ]
+            }
+          ]
+        },
+        {
+          "key": "failures",
+          "title": "Failure Trends",
+          "type": "bar",
+          "unit": "",
+          "description": "Final failed and broken tests per complete report.",
+          "labels": [
+            26,
+            28,
+            29,
+            30,
+            31,
+            46,
+            47,
+            48,
+            49,
+            50,
+            86,
+            93
+          ],
+          "series": [
+            {
+              "key": "failed",
+              "label": "Failed",
+              "values": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3,
+                2,
+                3,
+                0,
+                2,
+                0,
+                1
+              ]
+            },
+            {
+              "key": "broken",
+              "label": "Broken",
+              "values": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                2,
+                0,
+                1,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "key": "duration",
+          "title": "Test Execution Duration",
+          "type": "line",
+          "unit": "s",
+          "description": "Allure time span from first start to last finish, including gaps.",
+          "labels": [
+            26,
+            28,
+            29,
+            30,
+            31,
+            46,
+            47,
+            48,
+            49,
+            50,
+            86,
+            93
+          ],
+          "series": [
+            {
+              "key": "seconds",
+              "label": "Allure duration",
+              "values": [
+                129.274,
+                129.605,
+                91.562,
+                106.573,
+                107.022,
+                280.942,
+                238.265,
+                245.663,
+                204.158,
+                238.25,
+                420.601,
+                265.283
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "key": "outcomes",
+          "title": "Test results",
+          "columns": [
+            "Passed",
+            "Failed",
+            "Broken",
+            "Skipped",
+            "Total"
+          ],
+          "rows": [
+            [
+              81,
+              1,
+              0,
+              6,
+              88
+            ]
+          ]
+        }
+      ],
+      "warnings": []
+    },
+    "api": null
+  }
+}
