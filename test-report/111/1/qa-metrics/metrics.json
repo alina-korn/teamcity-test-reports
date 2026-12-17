@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "report_number": 111,
+  "attempt": 1,
+  "branch": "release1",
+  "profile": "api-ui",
+  "suites": [
+    {
+      "name": "api",
+      "status": "complete",
+      "source_attempt": 1
+    },
+    {
+      "name": "ui-chromium",
+      "status": "complete",
+      "source_attempt": 1
+    },
+    {
+      "name": "ui-firefox",
+      "status": "complete",
+      "source_attempt": 1
+    },
+    {
+      "name": "ui-webkit",
+      "status": "complete",
+      "source_attempt": 1
+    }
+  ],
+  "metrics": [
+    {
+      "key": "result_completeness",
+      "title": "Result completeness",
+      "value": "4 / 4",
+      "description": "Expected test sets with complete results."
+    }
+  ],
+  "result_completeness": {
+    "complete": 4,
+    "expected": 4,
+    "status": "Complete"
+  },
+  "has_coverage": true,
+  "warnings": [],
+  "sections": {
+    "functional": null,
+    "stability": {
+      "title": "Test Stability",
+      "cards": [
+        {
+          "key": "pass_rate",
+          "title": "Overall Pass Rate",
+          "value": 97.56,
+          "description": "80 passed / 82 executed",
+          "unit": "%"
+        },
+        {
+          "key": "failed",
+          "title": "Failed Tests",
+          "value": 1,
+          "description": "1 broken · 6 skipped",
+          "unit": ""
+        },
+        {
+          "key": "test_seconds",
+          "title": "Total Test Time",
+          "value": 320.0,
+          "description": "Sum of final executed test durations",
+          "unit": "s"
+        },
+        {
+          "key": "flaky_rate",
+          "title": "Flaky Test Rate",
+          "value": null,
+          "description": "No comparable retries after failure",
+          "unit": "%"
+        }
+      ],
+      "charts": [
+        {
+          "key": "regression",
+          "title": "Regression Trend",
+          "type": "line",
+          "unit": "%",
+          "description": "Pass rate across complete reports with known outcomes.",
+          "labels": [
+            26,
+            28,
+            29,
+            30,
+            31,
+            46,
+            47,
+            48,
+            49,
+            50,
+            86,
+            111
+          ],
+          "series": [
+            {
+              "key": "pass_rate",
+              "label": "Pass rate",
+              "values": [
+                100.0,
+                100.0,
+                100.0,
+                100.0,
+                100.0,
+                95.12,
+                97.56,
+                93.9,
+                100.0,
+                96.34,
+                100.0,
+                97.56
+              ]
+            }
+          ]
+        },
+        {
+          "key": "failures",
+          "title": "Failure Trends",
+          "type": "bar",
+          "unit": "",
+          "description": "Final failed and broken tests per complete report.",
+          "labels": [
+            26,
+            28,
+            29,
+            30,
+            31,
+            46,
+            47,
+            48,
+            49,
+            50,
+            86,
+            111
+          ],
+          "series": [
+            {
+              "key": "failed",
+              "label": "Failed",
+              "values": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3,
+                2,
+                3,
+                0,
+                2,
+                0,
+                1
+              ]
+            },
+            {
+              "key": "broken",
+              "label": "Broken",
+              "values": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                2,
+                0,
+                1,
+                0,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "key": "duration",
+          "title": "Test Execution Duration",
+          "type": "line",
+          "unit": "s",
+          "description": "Allure time span from first start to last finish, including gaps.",
+          "labels": [
+            26,
+            28,
+            29,
+            30,
+            31,
+            46,
+            47,
+            48,
+            49,
+            50,
+            86,
+            111
+          ],
+          "series": [
+            {
+              "key": "seconds",
+              "label": "Allure duration",
+              "values": [
+                129.274,
+                129.605,
+                91.562,
+                106.573,
+                107.022,
+                280.942,
+                238.265,
+                245.663,
+                204.158,
+                238.25,
+                420.601,
+                309.004
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "key": "outcomes",
+          "title": "Test results",
+          "columns": [
+            "Passed",
+            "Failed",
+            "Broken",
+            "Skipped",
+            "Unknown",
+            "Total"
+          ],
+          "rows": [
+            [
+              80,
+              1,
+              1,
+              6,
+              0,
+              88
+            ]
+          ]
+        }
+      ],
+      "warnings": []
+    },
+    "api": {
+      "title": "API Performance & Coverage",
+      "cards": [
+        {
+          "key": "coverage",
+          "title": "Swagger Operations Coverage",
+          "value": 4.45,
+          "description": "Current API run · 20 of 449 API operations covered.",
+          "unit": "%"
+        }
+      ],
+      "charts": [
+        {
+          "key": "coverage_trend",
+          "title": "Swagger Coverage Trend",
+          "type": "line",
+          "unit": "%",
+          "description": "Coverage by report number. The summary card shows only the current run.",
+          "labels": [
+            111
+          ],
+          "series": [
+            {
+              "key": "coverage",
+              "label": "Coverage",
+              "values": [
+                4.45
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "key": "slowest_endpoints",
+          "title": "Slowest Endpoints (Top 10)",
+          "columns": [
+            "Endpoint",
+            "Average (ms)",
+            "P95 (ms)",
+            "Errors"
+          ],
+          "rows": [
+            [
+              "POST /app/pipeline/repository/testConnection",
+              1272.69,
+              3408.97,
+              0
+            ],
+            [
+              "POST /app/pipeline",
+              343.63,
+              644.4,
+              0
+            ],
+            [
+              "POST /app/rest/vcs-roots",
+              104.98,
+              246.99,
+              0
+            ],
+            [
+              "GET /app/rest/pipelines/id:{id}",
+              55.88,
+              99.73,
+              0
+            ],
+            [
+              "GET /app/rest/buildTypes/{btLocator}/vcs-root-entries",
+              54.53,
+              100.46,
+              0
+            ],
+            [
+              "POST /app/rest/projects",
+              41.64,
+              240.93,
+              2
+            ],
+            [
+              "POST /app/rest/users/{userLocator}/tokens",
+              32.97,
+              37.37,
+              0
+            ],
+            [
+              "DELETE /app/rest/projects/{projectLocator}",
+              31.79,
+              91.03,
+              0
+            ],
+            [
+              "POST /app/rest/users",
+              24.41,
+              45.92,
+              3
+            ],
+            [
+              "DELETE /app/rest/users/{userLocator}/tokens/{name}",
+              21.43,
+              22.65,
+              0
+            ]
+          ]
+        }
+      ],
+      "warnings": []
+    }
+  }
+}
