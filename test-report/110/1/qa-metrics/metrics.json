@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "report_number": 110,
+  "attempt": 1,
+  "branch": null,
+  "profile": "api",
+  "suites": [
+    {
+      "name": "api",
+      "status": "complete",
+      "source_attempt": 1
+    }
+  ],
+  "metrics": [
+    {
+      "key": "result_completeness",
+      "title": "Result completeness",
+      "value": "1 / 1",
+      "description": "Expected test sets with complete results."
+    }
+  ],
+  "result_completeness": {
+    "complete": 1,
+    "expected": 1,
+    "status": "Complete"
+  },
+  "has_coverage": true,
+  "warnings": [],
+  "sections": {
+    "functional": null,
+    "stability": {
+      "title": "Test Stability",
+      "cards": [
+        {
+          "key": "pass_rate",
+          "title": "Overall Pass Rate",
+          "value": 100.0,
+          "description": "28 passed / 28 executed",
+          "unit": "%"
+        },
+        {
+          "key": "failed",
+          "title": "Failed Tests",
+          "value": 0,
+          "description": "0 broken · 0 skipped",
+          "unit": ""
+        },
+        {
+          "key": "test_seconds",
+          "title": "Total Test Time",
+          "value": 6.283,
+          "description": "Sum of final executed test durations",
+          "unit": "s"
+        },
+        {
+          "key": "flaky_rate",
+          "title": "Flaky Test Rate",
+          "value": null,
+          "description": "No comparable retries after failure",
+          "unit": "%"
+        }
+      ],
+      "charts": [
+        {
+          "key": "regression",
+          "title": "Regression Trend",
+          "type": "line",
+          "unit": "%",
+          "description": "Pass rate across complete reports with known outcomes.",
+          "labels": [
+            107,
+            109,
+            110
+          ],
+          "series": [
+            {
+              "key": "pass_rate",
+              "label": "Pass rate",
+              "values": [
+                100.0,
+                100.0,
+                100.0
+              ]
+            }
+          ]
+        },
+        {
+          "key": "failures",
+          "title": "Failure Trends",
+          "type": "bar",
+          "unit": "",
+          "description": "Final failed and broken tests per complete report.",
+          "labels": [
+            107,
+            109,
+            110
+          ],
+          "series": [
+            {
+              "key": "failed",
+              "label": "Failed",
+              "values": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "key": "broken",
+              "label": "Broken",
+              "values": [
+                0,
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "key": "duration",
+          "title": "Test Execution Duration",
+          "type": "line",
+          "unit": "s",
+          "description": "Allure time span from first start to last finish, including gaps.",
+          "labels": [
+            107,
+            109,
+            110
+          ],
+          "series": [
+            {
+              "key": "seconds",
+              "label": "Allure duration",
+              "values": [
+                10.564,
+                8.528,
+                10.256
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "key": "outcomes",
+          "title": "Test results",
+          "columns": [
+            "Passed",
+            "Failed",
+            "Broken",
+            "Skipped",
+            "Unknown",
+            "Total"
+          ],
+          "rows": [
+            [
+              28,
+              0,
+              0,
+              0,
+              0,
+              28
+            ]
+          ]
+        }
+      ],
+      "warnings": []
+    },
+    "api": {
+      "title": "API Performance & Coverage",
+      "cards": [
+        {
+          "key": "coverage",
+          "title": "Swagger Operations Coverage",
+          "value": 4.45,
+          "description": "Current API run · 20 of 449 API operations covered.",
+          "unit": "%"
+        }
+      ],
+      "charts": [
+        {
+          "key": "coverage_trend",
+          "title": "Swagger Coverage Trend",
+          "type": "line",
+          "unit": "%",
+          "description": "Coverage by report number. The summary card shows only the current run.",
+          "labels": [
+            107,
+            109,
+            110
+          ],
+          "series": [
+            {
+              "key": "coverage",
+              "label": "Coverage",
+              "values": [
+                4.45,
+                4.45,
+                4.45
+              ]
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "key": "slowest_endpoints",
+          "title": "Slowest Endpoints (Top 10)",
+          "columns": [
+            "Endpoint",
+            "Average (ms)",
+            "P95 (ms)",
+            "Errors"
+          ],
+          "rows": [
+            [
+              "GET /app/rest/buildTypes/{btLocator}/vcs-root-entries",
+              78.87,
+              146.22,
+              0
+            ],
+            [
+              "POST /app/rest/vcs-roots",
+              66.1,
+              139.15,
+              0
+            ],
+            [
+              "POST /app/rest/projects",
+              60.83,
+              349.21,
+              2
+            ],
+            [
+              "POST /app/rest/users",
+              44.79,
+              309.67,
+              3
+            ],
+            [
+              "POST /app/rest/users/{userLocator}/tokens",
+              37.78,
+              42.61,
+              0
+            ],
+            [
+              "DELETE /app/rest/projects/{projectLocator}",
+              35.29,
+              111.57,
+              0
+            ],
+            [
+              "GET /app/rest/users/{userLocator}/tokens",
+              32.92,
+              32.92,
+              0
+            ],
+            [
+              "DELETE /app/rest/users/{userLocator}/tokens/{name}",
+              29.24,
+              37.66,
+              0
+            ],
+            [
+              "DELETE /app/rest/users/{userLocator}",
+              20.55,
+              45.67,
+              0
+            ],
+            [
+              "POST /app/rest/userGroups",
+              20.35,
+              47.89,
+              0
+            ]
+          ]
+        }
+      ],
+      "warnings": []
+    }
+  }
+}
