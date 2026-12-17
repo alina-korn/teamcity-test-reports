@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "observations": [
+    {
+      "repository": "dileen-mollis/teamcity-snake7.0",
+      "run_id": 50124046246,
+      "run_number": 24,
+      "attempt": 1,
+      "report_number": 107,
+      "api_source_attempt": 1,
+      "branch": "refs/heads/feature/qa-metrics-api-coverage-final",
+      "profile": "api",
+      "commit_sha": "6543820d5285bfe3e60bfba2b3618564f5f36b78",
+      "timestamp_utc": "2026-12-17T18:16:51Z",
+      "coverage_percentage": 4.45,
+      "covered_operations": 20,
+      "total_operations": 449,
+      "tests_passed": true
+    }
+  ]
+}
