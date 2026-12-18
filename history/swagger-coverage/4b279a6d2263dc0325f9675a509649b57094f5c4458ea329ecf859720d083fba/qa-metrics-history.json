@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "observations": [
+    {
+      "repository": "dileen-mollis/teamcity-snake7.0",
+      "run_id": 50315899295,
+      "run_number": 32,
+      "attempt": 1,
+      "report_number": 115,
+      "api_source_attempt": 1,
+      "branch": "refs/heads/feature/enable-private-repository-tests",
+      "profile": "api-ui",
+      "commit_sha": "a3fda0902159bfa5b80833dc7a72699ed0b59c34",
+      "timestamp_utc": "2026-12-18T14:30:06Z",
+      "coverage_percentage": 4.45,
+      "covered_operations": 20,
+      "total_operations": 449,
+      "tests_passed": true
+    }
+  ]
+}
