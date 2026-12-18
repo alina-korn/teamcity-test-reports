@@ -1,0 +1,636 @@
+{
+  "schema_version": 1,
+  "report_number": 116,
+  "attempt": 1,
+  "branch": "release1",
+  "profile": "api-ui",
+  "suites": [
+    {
+      "name": "api",
+      "status": "complete",
+      "source_attempt": 1
+    },
+    {
+      "name": "ui-chromium",
+      "status": "complete",
+      "source_attempt": 1
+    },
+    {
+      "name": "ui-firefox",
+      "status": "complete",
+      "source_attempt": 1
+    },
+    {
+      "name": "ui-webkit",
+      "status": "complete",
+      "source_attempt": 1
+    }
+  ],
+  "metrics": [
+    {
+      "key": "result_completeness",
+      "title": "Result completeness",
+      "value": "4 / 4",
+      "description": "Expected test sets with complete results."
+    }
+  ],
+  "result_completeness": {
+    "complete": 4,
+    "expected": 4,
+    "status": "Complete"
+  },
+  "has_coverage": true,
+  "warnings": [],
+  "sections": {
+    "functional": {
+      "title": "Functional Quality",
+      "cards": [
+        {
+          "key": "critical_pass_rate",
+          "title": "Critical Tests Pass Rate",
+          "value": 100.0,
+          "description": "52 passed / 52 executed · Blocker + Critical",
+          "unit": "%"
+        }
+      ],
+      "charts": [
+        {
+          "key": "pass_rate_by_feature",
+          "title": "Pass Rate by Feature",
+          "type": "bar",
+          "unit": "%",
+          "description": "Passed / executed, excluding skipped tests.",
+          "labels": [
+            "Access Token Management",
+            "Authentication",
+            "Group Management",
+            "Pipeline Configuration",
+            "Project Management",
+            "User Management",
+            "VCS Integration"
+          ],
+          "series": [
+            {
+              "key": "pass_rate",
+              "label": "Pass rate",
+              "values": [
+                100.0,
+                100.0,
+                100.0,
+                100.0,
+                100.0,
+                100.0,
+                100.0
+              ]
+            }
+          ],
+          "index_axis": "y",
+          "zero_message": null
+        },
+        {
+          "key": "failures_by_feature",
+          "title": "Failed Tests by Feature",
+          "type": "bar",
+          "unit": "",
+          "description": "Final failed and broken tests by feature.",
+          "labels": [],
+          "series": [
+            {
+              "key": "failed",
+              "label": "Failed",
+              "values": []
+            },
+            {
+              "key": "broken",
+              "label": "Broken",
+              "values": []
+            }
+          ],
+          "index_axis": "y",
+          "zero_message": "No failed or broken tests"
+        }
+      ],
+      "tables": [
+        {
+          "key": "severity_breakdown",
+          "title": "Severity breakdown",
+          "columns": [
+            "Severity",
+            "Passed",
+            "Failed",
+            "Broken",
+            "Skipped",
+            "Unknown",
+            "Executed",
+            "Pass rate"
+          ],
+          "rows": [
+            [
+              "Blocker",
+              23,
+              0,
+              0,
+              0,
+              0,
+              23,
+              100.0
+            ],
+            [
+              "Critical",
+              29,
+              0,
+              0,
+              6,
+              0,
+              29,
+              100.0
+            ],
+            [
+              "Normal",
+              30,
+              0,
+              0,
+              0,
+              0,
+              30,
+              100.0
+            ]
+          ]
+        },
+        {
+          "key": "feature_breakdown",
+          "title": "Feature Breakdown",
+          "columns": [
+            "Feature",
+            "Passed",
+            "Failed",
+            "Broken",
+            "Skipped",
+            "Unknown",
+            "Executed",
+            "Pass rate"
+          ],
+          "rows": [
+            [
+              "Access Token Management",
+              3,
+              0,
+              0,
+              0,
+              0,
+              3,
+              100.0
+            ],
+            [
+              "Authentication",
+              26,
+              0,
+              0,
+              0,
+              0,
+              26,
+              100.0
+            ],
+            [
+              "Group Management",
+              4,
+              0,
+              0,
+              0,
+              0,
+              4,
+              100.0
+            ],
+            [
+              "Pipeline Configuration",
+              9,
+              0,
+              0,
+              6,
+              0,
+              9,
+              100.0
+            ],
+            [
+              "Project Management",
+              16,
+              0,
+              0,
+              0,
+              0,
+              16,
+              100.0
+            ],
+            [
+              "User Management",
+              20,
+              0,
+              0,
+              0,
+              0,
+              20,
+              100.0
+            ],
+            [
+              "VCS Integration",
+              4,
+              0,
+              0,
+              0,
+              0,
+              4,
+              100.0
+            ]
+          ]
+        }
+      ],
+      "warnings": []
+    },
+    "stability": {
+      "title": "Test Stability",
+      "cards": [
+        {
+          "key": "pass_rate",
+          "title": "Overall Pass Rate",
+          "value": 100.0,
+          "description": "82 passed / 82 executed",
+          "unit": "%"
+        },
+        {
+          "key": "failed",
+          "title": "Failed Tests",
+          "value": 0,
+          "description": "0 broken · 6 skipped",
+          "unit": ""
+        },
+        {
+          "key": "test_seconds",
+          "title": "Total Test Time",
+          "value": 240.086,
+          "description": "Sum of final executed test durations",
+          "unit": "s"
+        },
+        {
+          "key": "flaky_rate",
+          "title": "Flaky Test Rate",
+          "value": 3.7,
+          "description": "2 recovered / 54 retry-enabled executed tests",
+          "unit": "%"
+        }
+      ],
+      "charts": [
+        {
+          "key": "regression",
+          "title": "Regression Trend",
+          "type": "line",
+          "unit": "%",
+          "description": "Pass rate across complete reports with known outcomes.",
+          "labels": [
+            26,
+            28,
+            29,
+            30,
+            31,
+            46,
+            47,
+            48,
+            49,
+            50,
+            86,
+            111,
+            116
+          ],
+          "series": [
+            {
+              "key": "pass_rate",
+              "label": "Pass rate",
+              "values": [
+                100.0,
+                100.0,
+                100.0,
+                100.0,
+                100.0,
+                95.12,
+                97.56,
+                93.9,
+                100.0,
+                96.34,
+                100.0,
+                97.56,
+                100.0
+              ]
+            }
+          ],
+          "index_axis": "x",
+          "zero_message": null
+        },
+        {
+          "key": "failures",
+          "title": "Failure Trends",
+          "type": "bar",
+          "unit": "",
+          "description": "Final failed and broken tests per complete report.",
+          "labels": [
+            26,
+            28,
+            29,
+            30,
+            31,
+            46,
+            47,
+            48,
+            49,
+            50,
+            86,
+            111,
+            116
+          ],
+          "series": [
+            {
+              "key": "failed",
+              "label": "Failed",
+              "values": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3,
+                2,
+                3,
+                0,
+                2,
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "key": "broken",
+              "label": "Broken",
+              "values": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                2,
+                0,
+                1,
+                0,
+                1,
+                0
+              ]
+            }
+          ],
+          "index_axis": "x",
+          "zero_message": null
+        },
+        {
+          "key": "duration",
+          "title": "Test Execution Duration",
+          "type": "line",
+          "unit": "s",
+          "description": "Allure time span from first start to last finish, including gaps.",
+          "labels": [
+            26,
+            28,
+            29,
+            30,
+            31,
+            46,
+            47,
+            48,
+            49,
+            50,
+            86,
+            111,
+            116
+          ],
+          "series": [
+            {
+              "key": "seconds",
+              "label": "Allure duration",
+              "values": [
+                129.274,
+                129.605,
+                91.562,
+                106.573,
+                107.022,
+                280.942,
+                238.265,
+                245.663,
+                204.158,
+                238.25,
+                420.601,
+                309.004,
+                235.067
+              ]
+            }
+          ],
+          "index_axis": "x",
+          "zero_message": null
+        }
+      ],
+      "tables": [
+        {
+          "key": "outcomes",
+          "title": "Test results",
+          "columns": [
+            "Passed",
+            "Failed",
+            "Broken",
+            "Skipped",
+            "Unknown",
+            "Total"
+          ],
+          "rows": [
+            [
+              82,
+              0,
+              0,
+              6,
+              0,
+              88
+            ]
+          ]
+        },
+        {
+          "key": "flaky_tests",
+          "title": "Flaky tests (2)",
+          "columns": [
+            "Test",
+            "Browser",
+            "Status",
+            "Exception",
+            "Message",
+            "Allure"
+          ],
+          "rows": [
+            [
+              "test_create_project_without_repository",
+              "WebKit",
+              "Failed → Passed",
+              "AssertionError",
+              "Locator expected to be visible",
+              "32861b45b052b13"
+            ],
+            [
+              "test_user_creates_own_token_in_ui",
+              "WebKit",
+              "Failed → Passed",
+              "AssertionError",
+              "Locator expected to be visible",
+              "148bada549290793"
+            ]
+          ]
+        },
+        {
+          "key": "retried_tests",
+          "title": "Retried tests (2)",
+          "columns": [
+            "Test",
+            "Browser",
+            "Status",
+            "Exception",
+            "Message",
+            "Allure"
+          ],
+          "rows": [
+            [
+              "test_create_project_without_repository",
+              "WebKit",
+              "Failed → Passed",
+              "AssertionError",
+              "Locator expected to be visible",
+              "32861b45b052b13"
+            ],
+            [
+              "test_user_creates_own_token_in_ui",
+              "WebKit",
+              "Failed → Passed",
+              "AssertionError",
+              "Locator expected to be visible",
+              "148bada549290793"
+            ]
+          ]
+        }
+      ],
+      "warnings": []
+    },
+    "api": {
+      "title": "API Performance & Coverage",
+      "cards": [
+        {
+          "key": "coverage",
+          "title": "Swagger Operations Coverage",
+          "value": 4.45,
+          "description": "Current API run · 20 of 449 API operations covered.",
+          "unit": "%"
+        }
+      ],
+      "charts": [
+        {
+          "key": "coverage_trend",
+          "title": "Swagger Coverage Trend",
+          "type": "line",
+          "unit": "%",
+          "description": "Coverage by report number. The summary card shows only the current run.",
+          "labels": [
+            111,
+            116
+          ],
+          "series": [
+            {
+              "key": "coverage",
+              "label": "Coverage",
+              "values": [
+                4.45,
+                4.45
+              ]
+            }
+          ],
+          "index_axis": "x",
+          "zero_message": null
+        }
+      ],
+      "tables": [
+        {
+          "key": "slowest_endpoints",
+          "title": "Slowest Endpoints (Top 10)",
+          "columns": [
+            "Endpoint",
+            "Average (ms)",
+            "P95 (ms)",
+            "Errors"
+          ],
+          "rows": [
+            [
+              "POST /app/pipeline/repository/testConnection",
+              1363.42,
+              3520.69,
+              0
+            ],
+            [
+              "POST /app/pipeline",
+              246.54,
+              437.05,
+              0
+            ],
+            [
+              "GET /app/rest/pipelines/id:{id}",
+              50.69,
+              87.72,
+              0
+            ],
+            [
+              "POST /app/rest/vcs-roots",
+              35.91,
+              57.47,
+              0
+            ],
+            [
+              "GET /app/rest/buildTypes/{btLocator}/vcs-root-entries",
+              32.18,
+              57.08,
+              0
+            ],
+            [
+              "POST /app/rest/projects",
+              31.5,
+              175.21,
+              2
+            ],
+            [
+              "POST /app/rest/users/{userLocator}/tokens",
+              28.94,
+              33.91,
+              0
+            ],
+            [
+              "DELETE /app/rest/projects/{projectLocator}",
+              22.42,
+              65.86,
+              0
+            ],
+            [
+              "POST /app/rest/users",
+              18.96,
+              32.45,
+              3
+            ],
+            [
+              "GET /app/rest/users/{userLocator}/tokens",
+              18.13,
+              18.13,
+              0
+            ]
+          ]
+        }
+      ],
+      "warnings": []
+    }
+  }
+}
