@@ -1,0 +1,1 @@
+{"uuid": "707d9cc8-c841-4b22-803f-b141a548c8ce", "start": 1797606877845, "stop": 1797606882618, "befores": [{"status": "passed", "start": 1797606877845, "stop": 1797606877845, "name": "password"}], "afters": [{"start": 1797606882618, "name": "password:[redacted]"}]}
