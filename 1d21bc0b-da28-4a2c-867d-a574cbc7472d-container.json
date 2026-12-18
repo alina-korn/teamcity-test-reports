@@ -1,0 +1,1 @@
+{"uuid": "c5768dd2-62e5-4394-ad00-aad678420403", "children": ["d5a15cbc-89b0-4c9f-9de5-f8d5b6a4b195"], "start": 1797604640294, "stop": 1797604654551, "befores": [{"status": "passed", "start": 1797604640294, "stop": 1797604641094, "name": "Prepare private Git repository"}], "afters": []}
