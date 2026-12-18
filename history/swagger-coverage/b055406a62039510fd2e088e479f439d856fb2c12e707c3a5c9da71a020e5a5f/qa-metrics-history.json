@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "observations": [
+    {
+      "repository": "dileen-mollis/teamcity-snake7.0",
+      "run_id": 50305346739,
+      "run_number": 30,
+      "attempt": 1,
+      "report_number": 113,
+      "api_source_attempt": 1,
+      "branch": "refs/heads/feature/ui-test-stability",
+      "profile": "api-ui",
+      "commit_sha": "3ecfd52c88461e7be0807a17e671aae81938c409",
+      "timestamp_utc": "2026-12-18T13:29:57Z",
+      "coverage_percentage": 4.45,
+      "covered_operations": 20,
+      "total_operations": 449,
+      "tests_passed": true
+    }
+  ]
+}
